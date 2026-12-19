@@ -18,20 +18,20 @@ Each topic includes:
 
 📚 Topics Covered
 
-01| Variables and Data Types
-02| Operators
-03| Strings
-04| Lists
-05| Tuples and Sets
-06| Dictionaries
-07| Conditional Statements
-08| Loops
-09| Functions
-10| Comprehensions
-11| File Handling
-12| Modules and Libraries
-13| Object-Oriented Programming (OOP)
-14| Advanced Python Concepts
+01. Variables and Data Types
+02. Operators
+03. Strings
+04. Lists
+05. Tuples and Sets
+06. Dictionaries
+07. Conditional Statements
+08. Loops
+09. Functions
+10. Comprehensions
+11. File Handling
+12. Modules and Libraries
+13. Object-Oriented Programming (OOP)
+14. Advanced Python Concepts
 
 🛠️ Tools & Technologies
 
